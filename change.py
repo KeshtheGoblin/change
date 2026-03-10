@@ -47,12 +47,16 @@ while i != 0:
 
         if con == 'N':
             print('Shutting Down')
+            import time
+            time.sleep(3)
             continue
 
         elif con != 'Y':
             con = input('I didn\'t understand that. You aren\'t being rude are you? Y/N ')
             if con == 'Y':
                 print('Rude! Shutting Down!')
+                import time
+                time.sleep(3)
                 continue
             else:
                 print('Whatever... Shutting Down.\n')
